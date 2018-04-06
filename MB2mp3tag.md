@@ -24,9 +24,9 @@ The program starts working and after a few tens of seconds in the file "Piano Co
 
 [[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/02.png|alt=MB2mp3tag - program finished creating output file]]
 
-Next you open the mp3tag program, load a directory with music files into it, and launch the "Tag list - Tag" action:
+Next you open the mp3tag program, load a directory with music files into it, and launch the "Convert > Text file - Tag" action:
 
-[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/05.png|alt=mp3tag - configure action "tag from tag list"]]
+[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/05.png|alt=mp3tag - configure action "tag from text file"]]
 
 In the dialog that opens, in the "File name" field you give the path to the file that was created by my program, and in the "String format" field you specify the template that my program prepared the data from (by default: %discnumber%|%disctotal%|%album%|%track%|%tracknumber%|%tracktotal%|%title%|%composer%|%artist%|%year%|%organization%|%comment%|%url%). You confirm "OK" and after a while your music files are tagged:
 

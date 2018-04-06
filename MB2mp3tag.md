@@ -2,7 +2,7 @@
 
 ## Preface
 
-MB2mp3tag is an application for downloading music's metadata from musicbrainz.org and saving it in a format that can be used by mp3tag.
+_MB2mp3tag_ is an application for downloading music's metadata from musicbrainz.org and saving it in a format that can be used by mp3tag.
 
 _Musicbrainz.org_ is a huge database (https://musicbrainz.org/statistics) containing detailed information on music releases: titles of songs, compositions dates, recording dates, composers, performers, recording locations, etc. This information is stored in a relational database (https://musicbrainz.org/doc/MusicBrainz_Database/Schema).
 

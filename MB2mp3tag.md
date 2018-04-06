@@ -13,7 +13,9 @@ The source data are xml files. The release is downloaded as an xml file, each re
 
 Let's say you have music files from the "Mozart Piano Concertos (Andras Schiff)" release. You want to tag them in the mp3tag program. First you are looking for this release on the musicbrainz.org website. It is at https://musicbrainz.org/release/b0837172-673c-4416-80d6-8a5801e6f102:
 
-!["Piano concertos" release on musicbrainz.org](https://drive.google.com/file/d/1QwuD4kS_KA02Rwdl_XQAyGOJ0TcLHTeb/view)
+[[https://drive.google.com/file/d/1QwuD4kS_KA02Rwdl_XQAyGOJ0TcLHTeb|alt="Piano concertos" release on musicbrainz.org]]
+
+!["Piano concertos" release on musicbrainz.org](https://drive.google.com/file/d/1QwuD4kS_KA02Rwdl_XQAyGOJ0TcLHTeb)
 
 So you copy this address to the clipboard and run my program, giving the copied address as an argument:
 MB2mp3tag.exe https://musicbrainz.org/release/b0837172-673c-4416-80d6-8a5801e6f102

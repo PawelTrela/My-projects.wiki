@@ -35,3 +35,24 @@ In the dialog that opens, in the "File name" field you give the path to the file
 And here's how it looks in music player:
 
 [[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/07.png|alt=aimp3 (music player)]]
+
+## How to download and run MB2mp3tag application
+
+Go to subdirectory "executables" in this repository:
+https://github.com/PawelTrela/My-projects/tree/master/AudioTaggerWithMusicBrainz/executables
+
+There are the following files:
+
+1.
+**MB2mp3tag.exe** - Windows executable file.
+Save it on your drive, run windows console, change directory to the one where you saved MB2mp3tag.exe file (e.g.: cd c:\!moje\) and then you can run program, typing its name and giving argument and options.
+
+2.
+**MB2mp3tag.jar** - executable java archive. To run it, open windows console and type:
+java -jar MB2mp3tag.jar <argument>
+
+3.
+You can control behaviour of the program with command line options. Alternatively, you can use properties file. To do so, download **MB2mp3tag.properties** file and save it in the same directory where executable file is located. You can edit this file in any text file editor and change parameters as you will.
+
+4.
+For debugging purpose, there is a file **log4j2.xml**. If you download it and save in the same directory where executable file is located, then program will gather some debugging information in file MB2mp3tag.log.

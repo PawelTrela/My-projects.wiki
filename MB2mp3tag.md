@@ -13,11 +13,25 @@ The source data are xml files. The release is downloaded as an xml file, each re
 
 Let's say you have music files from the "Mozart Piano Concertos (Andras Schiff)" release. You want to tag them in the mp3tag program. First you are looking for this release on the musicbrainz.org website. It is at https://musicbrainz.org/release/b0837172-673c-4416-80d6-8a5801e6f102:
 
-[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/01.png|alt="Piano concertos" release on musicbrainz.org]]
-
-!["Piano concertos" release on musicbrainz.org](https://drive.google.com/file/d/1QwuD4kS_KA02Rwdl_XQAyGOJ0TcLHTeb)
+[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/03.png|alt="Piano concertos" release on musicbrainz.org]]
 
 So you copy this address to the clipboard and run my program, giving the copied address as an argument:
 MB2mp3tag.exe https://musicbrainz.org/release/b0837172-673c-4416-80d6-8a5801e6f102
 
-The program starts working and after a few tens of seconds in the file "Piano Concertos.txt" you have stored data for the tags. Then you open the mp3tag program, load a directory with music files into it, and launch the "Tag list - Tag" action. In the dialog that opens, in the "File name" field you give the path to the file that was created by my program, and in the "String format" field you specify the template that my program prepared the data from (by default: %discnumber%|%disctotal%|%album%|%track%|%tracknumber%|%tracktotal%|%title%|%composer%|%artist%|%year%|%organization%|%comment%|%url%). You confirm "OK" and after a while your music files are tagged.
+[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/01.png|alt=MB2mp3tag - run program]]
+
+The program starts working and after a few tens of seconds in the file "Piano Concertos.txt" you have stored data for the tags:
+
+[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/02.png|alt=MB2mp3tag - program finished creating output file]]
+
+Next you open the mp3tag program, load a directory with music files into it, and launch the "Tag list - Tag" action:
+
+[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/05.png|alt=mp3tag - configure action "tag from tag list"]]
+
+In the dialog that opens, in the "File name" field you give the path to the file that was created by my program, and in the "String format" field you specify the template that my program prepared the data from (by default: %discnumber%|%disctotal%|%album%|%track%|%tracknumber%|%tracktotal%|%title%|%composer%|%artist%|%year%|%organization%|%comment%|%url%). You confirm "OK" and after a while your music files are tagged:
+
+[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/06.png|alt=mp3tag - tag's updated]]
+
+And here's how it looks in music player:
+
+[[https://github.com/PawelTrela/My-projects/blob/master/AudioTaggerWithMusicBrainz/images/07.png|alt=aimp3 (music player)]]
